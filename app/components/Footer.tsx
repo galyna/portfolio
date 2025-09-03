@@ -53,9 +53,7 @@ export default function Footer() {
               <FaEnvelope />
             </a>
           </div>
-          <p className="text-sm">
-            © {new Date().getFullYear()} {siteConfig.name}. Made with care in Ukraine.
-          </p>
+          
         </div>
       </div>
     </footer>

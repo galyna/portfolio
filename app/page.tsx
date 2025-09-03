@@ -12,8 +12,6 @@ const load = (path: string) =>
 const About = load("About");
 const Reviews = load("Reviews");
 const SubscribeForm = load("SubscribeForm");
-const GallerySkin = load("gallery/GallerySkin");
-const GalleryBody = load("gallery/GalleryBody");
 
 
 export default function Home() {
@@ -25,9 +23,7 @@ export default function Home() {
       <main id="main-content" role="main">
         <Hero />
         <Benefits />
-        <GallerySkin />
         <About />
-        <GalleryBody />
         <SubscribeForm />
         <Reviews />
       </main>
